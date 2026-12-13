@@ -130,7 +130,7 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
       </section>
 
       <footer>
-        <p>© 2026 Laxminarayan Dewangan | All Rights Reserved</p>
+        <p> | All Rights Reserved</p>
       </footer>
     </div>
   );
