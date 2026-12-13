@@ -49,9 +49,9 @@ function App() {
       <section id="about" className="section">
         <h2>About Me</h2>
         <p>
-         I am a passionate and motivated Software Developer with a strong interest in web development and modern technologies. I have knowledge of HTML, CSS, JavaScript, React.js, Node.js, Express.js, and MongoDB.
+         I am a passionate  Software Developer with a strong interest in web development and modern technologies. I have knowledge of HTML, CSS, JavaScript, React.js, Node.js, Express.js, and MongoDB.
 
-I enjoy developing responsive, user-friendly, and efficient web applications. I have worked on projects such as a Multi Code IDE using the MERN Stack, which has helped me improve my programming, problem-solving, and development skills.
+I enjoy developing responsive, user-friendly,  efficient web applications. I have worked on projects such as a Multi Code IDE using the MERN Stack, which has helped me improve my programming, problem-solving, and development skills.
 
 I am always eager to learn new technologies, explore innovative ideas, and improve my technical knowledge. My goal is to become a skilled Software Developer and contribute to building impactful software solutions.
         </p>
