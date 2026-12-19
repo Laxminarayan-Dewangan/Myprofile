@@ -2,8 +2,8 @@
 
 
 
-import React from "react";
 import "./App.css";
+import profile from "./assets/profile.jpeg"
 
 function App() {
   return (
@@ -41,7 +41,7 @@ function App() {
           </a>
         </div>
         <div className="hero-image">
-          <img src="D:\portfolio\portfolio\src\assets\Image.jpeg" alt="My Profile" />
+          <img src="./assets/profile.jpeg" alt="My Profile" />
         </div>
       </section>
 
@@ -49,9 +49,9 @@ function App() {
       <section id="about" className="section">
         <h2>About Me</h2>
         <p>
-         I am a passionate  Software Developer with a strong interest in web development and modern technologies. I have knowledge of HTML, CSS, JavaScript, React.js, Node.js, Express.js, and MongoDB.
+         I am a passionate  Software Developer with a strong interest in web development and modern technologies. I have knowledge of Mern Stack and Flutter Development.
 
-I enjoy developing responsive, user-friendly,  efficient web applications. I have worked on projects such as a Multi Code IDE using the MERN Stack, which has helped me improve my programming, problem-solving, and development skills.
+I enjoy developing responsive, user-friendly,  efficient web applications. I have worked on  multiple projects, which has helped me improve my programming, problem-solving, and development skills.
 
 I am always eager to learn new technologies, explore innovative ideas, and improve my technical knowledge. My goal is to become a skilled Software Developer and contribute to building impactful software solutions.
         </p>
@@ -61,8 +61,8 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
       <section id="skills" className="section dark">
         <h2>My Skills</h2>
         <div className="skills">
-          {["HTML", "CSS", "JavaScript", "React.js",
-            "Node.js", "Express.js", "MongoDB", "Git & GitHub"]
+          {["C++","Java","Python","Flutter" ,"HTML", "CSS", "JavaScript", "React.js",
+            "Node.js", "Express.js", "MongoDB","Boostrap ","Git & GitHub","PostmanAPI","Firebase"]
             .map((skill) => (
               <div className="skill" key={skill}>{skill}</div>
             ))}
@@ -74,9 +74,9 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
         <h2>My Projects</h2>
         <div className="projects">
           <div className="project-card">
-            <h3>Multi Code IDE</h3>
+            <h3>Image Search</h3>
             <p>
-              A web-based coding platform developed
+              A web-based Searching platform developed
               using React.js, Node.js and MongoDB.
             </p>
             <a href="https://github.com/Laxminarayan-Dewangan"
@@ -89,7 +89,7 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
             <h3>Portfolio Website</h3>
             <p>
               A responsive personal portfolio website
-              built using React.js and CSS.
+              built using React.js.
             </p>
             <a href="https://github.com/Laxminarayan-Dewangan"
               target="_blank" rel="noreferrer">
@@ -104,8 +104,9 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
         <h2>Education</h2>
         <div className="education">
           <h3>Bachelor of Technology (B.Tech)</h3>
-          <p>Chhattisgarh Swami Vivekanand Technical University, Bhilai</p>
+          
           <p>Computer Science and Engineering</p>
+          <p>Chhattisgarh Swami Vivekanand Technical University, Bhilai</p>
         </div>
       </section>
 
@@ -113,7 +114,7 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
       <section id="contact" className="section">
         <h2>Contact Me</h2>
         <div className="contact">
-          <p>Email: your-email@example.com</p>
+          <p>Email: laxminarayandewangan07@gmail.com</p>
           <p>
             GitHub:
             <a href="https://github.com/Laxminarayan-Dewangan">
@@ -130,7 +131,7 @@ I am always eager to learn new technologies, explore innovative ideas, and impro
       </section>
 
       <footer>
-        <p> © 2026 Laxminarayan Dewangan | All Rights Reserved</p>
+        <p>  | All Rights Reserved</p>
       </footer>
     </div>
   );
