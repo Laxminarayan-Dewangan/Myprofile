@@ -1,11 +1,14 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+// import profile from "./assets/profile.jpeg"
 
-// https://vite.dev/config/
+//  import https:vite.dev/config/
 export default defineConfig({
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
   plugins: [react()],
+  base:'/portfolio/'
+ 
 })
